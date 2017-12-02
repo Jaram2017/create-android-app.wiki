@@ -1,4 +1,4 @@
-Jaram Simple-Android study Wiki.
+Jaram Simple-Android study Wiki.  
 There are Meeting logs and Personal study logs in here
 
 1. [[2017-09-13| 2017-09-13]]
