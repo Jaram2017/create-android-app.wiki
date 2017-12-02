@@ -1,4 +1,5 @@
-Welcome to the CreateAndroid_Application wiki!
+Jaram Simple-Android study Wiki.
+There are Meeting logs and Personal study logs in here
 
 1. [[2017-09-13| 2017-09-13]]
 2. [[2017-09-23| 2017-09-23]]
